@@ -115,17 +115,15 @@ using namespace std;
 
 int main() {
 
-    Stack s1(10);
-
-    s1.push(10);
-    s1.push(20);
-    s1.push(30);
-    cout<<"Stack before pop \n";
-    s1.display();
-
-    s1.pop();
-    cout << "\nStack after pop \n";
-    s1.display();
-
+    Stack s1(5);
+    for(int i =1;i<=5;i++){
+        s1.push(i);
+    }
+    
+    for(int i=0;i<5/2+1;i++){
+    int t = s1.pop()*s1.pop();
+    s1.push(t);    
+    }
+    cout<<s1.pop()<<endl;
     return 0;
 }
